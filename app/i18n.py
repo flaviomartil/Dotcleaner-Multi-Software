@@ -248,20 +248,20 @@ T = {
         "preview_only": "Solo vista previa: no se eliminó nada.",
         "show_list": "Mostrar la lista",
         "hide_list": "Ocultar la lista",
-        "trash_warning": "La papelera de la unidad contiene {n} archivo(s) eliminados en el Finder: se borrarán definitivamente. Marca «Conservar la papelera de la unidad» para guardarlos.",
+        "trash_warning": "La papelera de la unidad contiene {n} archivo(s) eliminados desde el Finder: se borrarán definitivamente. Marca «Conservar la papelera de la unidad» para guardarlos.",
         "confirm_title": "¿Eliminar la basura?",
         "confirm_text": "¿Eliminar {items} ({size}) de {drive}?\nPodrás deshacerlo desde el Historial (7 días, hasta 200 MB).",
         "delete": "Eliminar",
         "cancel": "Cancelar",
         "done": "Listo: {items} eliminado(s) ({size} liberados).",
-        "partial": "{items} eliminado(s). {left} no se pudieron eliminar (unidad de solo lectura o en uso).",
-        "came_back": "macOS volvió a crear {left} carpeta(s) del sistema mientras la unidad está conectada. Es inofensivo: expulsa la unidad ahora.",
+        "partial": "{items} eliminado(s). No se pudo eliminar: {left} (unidad de solo lectura o en uso).",
+        "came_back": "macOS volvió a crear {left} del sistema mientras la unidad está conectada. Es inofensivo: expulsa la unidad ahora.",
         "ejected": "{drive} expulsada: ya puedes desconectarla.",
         "eject_failed": "No se pudo expulsar {drive}. Cierra los archivos abiertos en ella y expúlsala desde el Finder o el Explorador de archivos.",
         "err_not_found": "Esta unidad o carpeta ya no existe. Pulsa Actualizar.",
         "err_not_folder": "No es una carpeta.",
         "err_forbidden": "Es una carpeta del sistema o personal: elige una tarjeta SD o una memoria USB.",
-        "err_junk_root": "Esta carpeta es basura en sí misma: elimínala directamente.",
+        "err_junk_root": "Esta carpeta es en sí misma basura: elimínala directamente.",
         "err_cannot_open": "No se puede leer esta unidad. En macOS, permite que la app acceda a los volúmenes extraíbles.",
         "choose_first": "Elige primero una unidad.",
         "help": "Ayuda",
@@ -270,7 +270,7 @@ T = {
         "help_title": "Cómo funciona Dotcleaner",
         "help_text": (
             "Al copiar archivos de un Mac a una tarjeta SD o memoria USB, macOS añade archivos ocultos: "
-            "un gemelo «._» por cada archivo, un «.DS_Store» en cada carpeta y las carpetas «.Spotlight-V100», "
+            "una copia «._» por cada archivo, un «.DS_Store» en cada carpeta y las carpetas «.Spotlight-V100», "
             "«.Trashes» y «.fseventsd». En una consola pueden aparecer como juegos fantasma.\n\n"
             "1. Elige una unidad: tu tarjeta SD o memoria USB.\n"
             "2. Opciones: archivos de Windows, conservar la papelera, expulsar al terminar.\n"
@@ -316,7 +316,7 @@ T = {
         "drop_hint": "把文件夹拖到这里即可选中",
         "undo_btn": "撤销上次清理",
         "undo_done": "{drive}：已恢复 {items}。",
-        "undo_none": "无可撤销：没有保留副本（超过 200 MB 或超过 7 天），或磁盘未接入。",
+        "undo_none": "没有可撤销的内容：未保留副本（超过 200 MB，或副本已超过 7 天），或磁盘未接入。",
         "step_scan": "3. 扫描",
         "scan_btn": "扫描（仅预览，不删除任何内容）",
         "scanning": "正在扫描…",
@@ -340,15 +340,15 @@ T = {
         "delete": "删除",
         "cancel": "取消",
         "done": "完成：已删除 {items}（释放 {size}）。",
-        "partial": "已删除 {items}。有 {left} 项无法删除（磁盘为只读或正在使用）。",
-        "came_back": "磁盘插入期间，macOS 重新创建了 {left} 个系统文件夹。这无害：请现在推出磁盘。",
+        "partial": "已删除 {items}。有 {left}无法删除（磁盘为只读或正在使用）。",
+        "came_back": "磁盘插入期间，macOS 重新创建了 {left}（系统文件夹）。这无害：请现在推出磁盘。",
         "ejected": "{drive} 已推出，可以拔下了。",
         "eject_failed": "无法推出 {drive}。请关闭其中打开的文件，然后在访达或文件资源管理器中推出。",
         "err_not_found": "该磁盘或文件夹已不存在。请点击“刷新”。",
         "err_not_folder": "这不是文件夹。",
         "err_forbidden": "这是系统文件夹或个人文件夹：请选择 SD 卡或 U 盘。",
         "err_junk_root": "该文件夹本身就是垃圾：请直接删除它。",
-        "err_cannot_open": "无法读取该磁盘。在 macOS 上，请允许本应用访问可移除宗卷。",
+        "err_cannot_open": "无法读取该磁盘。在 macOS 上，请允许本应用访问可移除卷。",
         "choose_first": "请先选择一个磁盘。",
         "help": "帮助",
         "quit": "退出",
@@ -356,7 +356,7 @@ T = {
         "help_title": "Dotcleaner 如何工作",
         "help_text": (
             "从 Mac 向 SD 卡或 U 盘复制文件时，macOS 会添加隐藏文件：每个文件都有一个“._”副本，"
-            "每个文件夹里有一个“.DS_Store”，还有“.Spotlight-V100”“.Trashes”“.fseventsd”等文件夹。"
+            "每个文件夹里有一个“.DS_Store”，还有“.Spotlight-V100”、“.Trashes”和“.fseventsd”等文件夹。"
             "在游戏掌机上，它们可能显示为无法启动的幽灵游戏。\n\n"
             "1. 选择磁盘：选择你的 SD 卡或 U 盘。\n"
             "2. 选项：Windows 文件、保留废纸篓、完成后推出。\n"
@@ -378,7 +378,7 @@ T = {
         "refresh": "रीफ़्रेश करें",
         "other_folder": "दूसरा फ़ोल्डर…",
         "choose_folder_title": "ड्राइव या फ़ोल्डर चुनें",
-        "no_drive": "कोई SD कार्ड या USB ड्राइव नहीं मिली। एक लगाएँ, फिर “रीफ़्रेश करें” पर क्लिक करें।",
+        "no_drive": "कोई SD कार्ड या USB ड्राइव नहीं मिली। एक ड्राइव लगाएँ, फिर “रीफ़्रेश करें” पर क्लिक करें।",
         "safe_mode": "Mac फ़ॉर्मेट वाली ड्राइव: सुरक्षित मोड। केवल बेकार फ़ाइलें हटेंगी, सिस्टम फ़ोल्डर रखे जाएँगे।",
         "step_options": "2. विकल्प",
         "opt_windows": "Windows फ़ाइलें भी हटाएँ (Thumbs.db, desktop.ini)",
@@ -386,7 +386,7 @@ T = {
         "opt_eject": "काम पूरा होने पर ड्राइव इजेक्ट करें",
         "opt_watch": "नए ड्राइव अपने-आप साफ़ करें",
         "watch_title": "ऑटोमैटिक सफ़ाई चालू करें?",
-        "watch_text": "Dotcleaner खुला रहने तक, अब से आप जो भी ड्राइव लगाएँगे वह बिना पूछे तुरंत साफ़ हो जाएगा। पहले से लगे ड्राइव को छुआ नहीं जाएगा, और ट्रैश में फ़ाइलें हों तो कुछ नहीं हटेगा। सिर्फ़ macOS की आम फ़ालतू फ़ाइलें हटाई जाती हैं। चालू करें?",
+        "watch_text": "Dotcleaner खुला रहने तक, अब से आप जो भी ड्राइव लगाएँगे वह बिना पूछे तुरंत साफ़ हो जाएगी। पहले से लगे ड्राइव को छुआ नहीं जाएगा, और ट्रैश में फ़ाइलें हों तो कुछ नहीं हटेगा। सिर्फ़ macOS की आम फ़ालतू फ़ाइलें हटाई जाती हैं। चालू करें?",
         "watch_done": "{drive}: {items} अपने-आप हटाए गए ({size} खाली हुआ)।",
         "watch_clean": "{drive}: पहले से साफ़ है।",
         "watch_trash": "{drive}: ट्रैश में फ़ाइलें हैं, इसलिए कुछ नहीं हटाया गया। इस ड्राइव को हाथ से साफ़ करें।",
@@ -402,7 +402,7 @@ T = {
         "drop_hint": "चुनने के लिए फ़ोल्डर यहाँ छोड़ें",
         "undo_btn": "पिछली सफ़ाई वापस करें",
         "undo_done": "{drive}: {items} वापस रखे गए।",
-        "undo_none": "वापस करने को कुछ नहीं: कोई कॉपी नहीं रखी गई (200 MB से ज़्यादा, या 7 दिन से पुरानी), या ड्राइव लगा नहीं है।",
+        "undo_none": "वापस करने को कुछ नहीं: कोई कॉपी नहीं रखी गई (200 MB से ज़्यादा, या 7 दिन से पुरानी), या ड्राइव लगी नहीं है।",
         "step_scan": "3. स्कैन करें",
         "scan_btn": "स्कैन करें (केवल पूर्वावलोकन, कुछ नहीं हटेगा)",
         "scanning": "स्कैन हो रहा है…",
@@ -420,14 +420,14 @@ T = {
         "preview_only": "केवल पूर्वावलोकन: कुछ भी नहीं हटाया गया।",
         "show_list": "सूची दिखाएँ",
         "hide_list": "सूची छिपाएँ",
-        "trash_warning": "ड्राइव के ट्रैश में Finder से हटाई गई {n} फ़ाइलें हैं: वे हमेशा के लिए मिट जाएँगी। उन्हें रखने के लिए “ड्राइव का ट्रैश रखें” चुनें।",
+        "trash_warning": "ड्राइव के ट्रैश में Finder से हटाई गई {n} फ़ाइल(ें) हैं: वे हमेशा के लिए मिट जाएँगी। उन्हें रखने के लिए “ड्राइव का ट्रैश रखें” चुनें।",
         "confirm_title": "बेकार फ़ाइलें हटाएँ?",
         "confirm_text": "{drive} से {items} ({size}) हटाएँ?\nइतिहास से इसे वापस किया जा सकता है (7 दिन, 200 MB तक)।",
         "delete": "हटाएँ",
         "cancel": "रद्द करें",
         "done": "हो गया: {items} हटाए गए ({size} खाली हुआ)।",
-        "partial": "{items} हटाए गए। {left} आइटम नहीं हटाए जा सके (ड्राइव केवल-पढ़ने योग्य है या उपयोग में है)।",
-        "came_back": "ड्राइव लगी रहने के दौरान macOS ने {left} सिस्टम फ़ोल्डर फिर से बना दिए। यह हानिरहित है: अब ड्राइव इजेक्ट करें।",
+        "partial": "{items} हटाए गए। {left} नहीं हटाए जा सके (ड्राइव केवल-पढ़ने योग्य है या उपयोग में है)।",
+        "came_back": "ड्राइव लगी रहने के दौरान macOS ने सिस्टम के {left} फिर से बना दिए। यह हानिरहित है: अब ड्राइव इजेक्ट करें।",
         "ejected": "{drive} इजेक्ट हो गई: अब आप इसे निकाल सकते हैं।",
         "eject_failed": "{drive} इजेक्ट नहीं हो सकी। उस पर खुली फ़ाइलें बंद करें, फिर Finder या File Explorer से इजेक्ट करें।",
         "err_not_found": "यह ड्राइव या फ़ोल्डर अब मौजूद नहीं है। “रीफ़्रेश करें” पर क्लिक करें।",
